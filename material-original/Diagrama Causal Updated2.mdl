@@ -1,0 +1,123 @@
+{UTF-8}
+Déficit  = A FUNCTION OF( Demanda graduados TI,Graduados carreras TI contratados)
+	~	
+	~		|
+
+Crecimiento del mercado  = A FUNCTION OF( )
+	~	
+	~		|
+
+Demanda graduados TI  = A FUNCTION OF( Crecimiento del mercado)
+	~	
+	~		|
+
+Admitidos Becados  = A FUNCTION OF( Estudiantes que aplican a TI)
+	~	
+	~		|
+
+Admitidos no becados  = A FUNCTION OF( Estudiantes que aplican a TI)
+	~	
+	~		|
+
+Contratacion  = A FUNCTION OF( Graduados Carreras TI)
+	~	
+	~		|
+
+Estudiantes que aplican a TI  = A FUNCTION OF( Admitidos Becados,Admitidos no becados\
+		)
+	~	
+	~		|
+
+Estudiantes TI  = A FUNCTION OF( Admitidos Becados,Admitidos no becados,Graduación)
+	~	
+	~		|
+
+Graduación  = A FUNCTION OF( Estudiantes TI)
+	~	
+	~		|
+
+Graduados Carreras TI  = A FUNCTION OF( Contratacion,Graduación)
+	~	
+	~		|
+
+Graduados carreras TI contratados  = A FUNCTION OF( Contratacion)
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$192-192-192,0,Times New Roman|12||0-0-0|0-0-0|0-0-255|-1--1--1|-1--1--1|96,96,90,0
+10,1,Graduados carreras TI contratados,741,331,64,19,8,3,0,0,0,0,0,0
+10,2,Contratacion,761,185,41,11,8,3,0,0,0,0,0,0
+10,3,Graduados Carreras TI,563,187,38,19,8,3,0,0,0,0,0,0
+10,4,Graduación,497,301,37,11,8,3,0,0,0,0,0,0
+10,5,Estudiantes TI,281,305,45,11,8,3,0,0,0,0,0,0
+10,6,Admitidos Becados,120,161,33,19,8,3,0,0,0,0,0,0
+10,7,Estudiantes que aplican a TI,123,311,50,19,8,3,0,0,0,0,0,0
+10,8,Admitidos no becados,133,475,43,19,8,3,0,0,0,0,0,0
+1,9,2,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(792,272)|
+1,10,2,3,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(664,271)|
+1,11,3,2,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(669,95)|
+1,12,4,3,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(497,228)|
+1,13,5,4,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(409,202)|
+1,14,4,5,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(337,403)|
+1,15,6,5,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(249,201)|
+1,16,7,6,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(47,258)|
+1,17,6,7,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(185,194)|
+1,18,8,5,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(218,447)|
+1,19,7,8,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(41,385)|
+1,20,8,7,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(209,416)|
+12,21,0,663,179,29,29,5,135,0,0,-1,0,0,0
+B4
+12,22,0,388,314,36,36,5,135,0,0,-1,0,0,0
+B3
+12,23,0,130,236,27,27,4,135,0,0,-1,0,0,0
+B1
+12,24,0,132,399,28,28,5,135,0,0,-1,0,0,0
+B2
+10,25,Déficit,596,384,22,11,8,3,0,0,0,0,0,0
+10,26,Demanda graduados TI,739,417,43,19,8,3,0,0,0,0,0,0
+10,27,Crecimiento del mercado,653,519,50,19,8,3,0,0,0,0,0,0
+1,28,26,25,1,0,43,0,2,64,0,-1--1--1,|0||-1--1--1,1|(621,453)|
+1,29,27,26,1,0,43,0,2,64,0,-1--1--1,|0||-1--1--1,1|(734,500)|
+1,30,1,25,1,0,45,0,2,64,0,-1--1--1,|0||-1--1--1,1|(627,295)|
+///---\\\
+:L<%^E!@
+9:Current
+23:0
+15:0,0,0,0,0,0
+19:90,1
+27:0,
+34:0,
+5:Demanda graduados TI
+24:0
+25:0
+26:0

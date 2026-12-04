@@ -1,0 +1,123 @@
+{UTF-8}
+Estudiantes carreras TI  = A FUNCTION OF( Becas otorgadas,Capacidad instalada de las universidades\
+		,Inversión del MinTIC,Reconversión de ingenieros de otras áreas a programas TI)
+	~	
+	~		|
+
+Becas otorgadas  = A FUNCTION OF( Inversión del MinTIC)
+	~	
+	~		|
+
+Demanda de profesionales TI locales  = A FUNCTION OF( Profesionales TI extranjeros contratados\
+		)
+	~	
+	~		|
+
+Graduados de carreras TI  = A FUNCTION OF( Estudiantes carreras TI)
+	~	
+	~		|
+
+Profesionales TI extranjeros contratados  = A FUNCTION OF( Déficit profesionales TI locales\
+		)
+	~	
+	~		|
+
+Capacidad instalada de las universidades  = A FUNCTION OF( Estudiantes carreras TI)
+	~	
+	~		|
+
+Déficit profesionales TI locales  = A FUNCTION OF( Demanda de profesionales TI locales\
+		,Graduados de carreras TI contratados)
+	~	
+	~		|
+
+Graduados de carreras TI contratados  = A FUNCTION OF( Graduados de carreras TI)
+	~	
+	~		|
+
+Inversión del MinTIC  = A FUNCTION OF( Déficit profesionales TI locales)
+	~	
+	~		|
+
+Reconversión de ingenieros de otras áreas a programas TI  = A FUNCTION OF( Inversión del MinTIC\
+		)
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$192-192-192,0,Times New Roman|12||0-0-0|0-0-0|0-0-255|-1--1--1|-1--1--1|96,96,100,0
+10,1,Estudiantes carreras TI,497,159,36,19,8,131,0,0,0,0,0,0
+10,2,Graduados de carreras TI,582,249,46,19,8,131,0,0,0,0,0,0
+10,3,Inversión del MinTIC,367,312,46,21,8,131,0,0,0,0,0,0
+10,4,Capacidad instalada de las universidades,591,44,77,23,8,131,0,0,0,0,0,0
+10,5,Déficit profesionales TI locales,456,377,65,19,8,3,0,0,0,0,0,0
+10,6,Demanda de profesionales TI locales,357,456,75,19,8,3,0,0,0,0,0,0
+10,7,Reconversión de ingenieros de otras áreas a programas TI,475,578,103,34,8,131,0,0,0,0,0,0
+10,8,Graduados de carreras TI contratados,564,328,73,19,8,131,0,0,0,0,0,0
+1,9,1,2,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(559,195)|
+1,10,5,3,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(428,368)|
+1,11,6,5,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(364,417)|
+1,12,7,1,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(705,373)|
+1,13,3,7,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(343,561)|
+1,14,4,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(529,88)|
+1,15,1,4,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(565,132)|
+1,16,2,8,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(595,283)|
+1,17,8,5,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(519,372)|
+1,18,3,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(388,200)|
+10,19,Profesionales TI extranjeros contratados,538,512,75,19,8,3,0,0,0,0,0,0
+1,20,5,19,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(565,432)|
+1,21,19,6,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(379,515)|
+12,22,0,472,444,32,32,4,135,0,0,-1,0,0,0
+B1
+12,23,0,624,420,31,31,5,135,0,0,-1,0,0,0
+B2
+12,24,0,475,264,30,30,4,135,0,0,-1,0,0,0
+B3
+12,25,0,551,103,20,20,5,7,0,0,-1,0,0,0
+B7
+10,26,Becas otorgadas,284,181,53,11,8,3,0,0,0,0,0,0
+1,27,3,26,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(312,264)|
+1,28,26,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(455,140)|
+12,29,0,368,176,20,20,4,7,0,0,-1,0,0,0
+B8
+///---\\\
+:L<%^E!@
+9:Current
+23:0
+15:0,0,0,0,0,0
+19:100,0
+27:0,
+34:0,
+5:Reconversión de ingenieros de otras áreas a programas TI
+24:0
+25:0
+26:0

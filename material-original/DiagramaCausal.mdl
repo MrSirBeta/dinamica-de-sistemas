@@ -1,0 +1,168 @@
+{UTF-8}
+Becas otorgadas  = A FUNCTION OF( Inversión del MinTIC)
+	~	
+	~		|
+
+Estudiantes carreras TI  = A FUNCTION OF( Becas otorgadas,Capacidad instalada de las universidades\
+		,Deserción estudiantil,Estudiantes aplicando a ingenierías,Inversión del MinTIC,\
+		Reconversión de ingenieros de otras áreas a programas TI)
+	~	
+	~		|
+
+Demanda de profesionales TI locales  = A FUNCTION OF( Profesionales TI extranjeros contratados\
+		)
+	~	
+	~		|
+
+Graduados de carreras TI  = A FUNCTION OF( Estudiantes carreras TI)
+	~	
+	~		|
+
+Profesionales TI extranjeros contratados  = A FUNCTION OF( Déficit profesionales TI locales\
+		)
+	~	
+	~		|
+
+Capacidad instalada de las universidades  = A FUNCTION OF( Estudiantes carreras TI)
+	~	
+	~		|
+
+Capacidades desarrolladas en matemáticas y ciencias en los bachilleres  = A FUNCTION OF\
+		( Fortalecimiento en formación en ciencias y matematicas en colegios)
+	~	
+	~		|
+
+Deserción estudiantil  = A FUNCTION OF( Capacidades desarrolladas en matemáticas y ciencias en los bachilleres\
+		)
+	~	
+	~		|
+
+Déficit profesionales TI locales  = A FUNCTION OF( Demanda de profesionales TI locales\
+		,Graduados de carreras TI contratados)
+	~	
+	~		|
+
+Estigmatización de las ingenierías como difíciles  = A FUNCTION OF( Capacidades desarrolladas en matemáticas y ciencias en los bachilleres\
+		)
+	~	
+	~		|
+
+Estudiantes aplicando a ingenierías  = A FUNCTION OF( Capacidades desarrolladas en matemáticas y ciencias en los bachilleres\
+		,Estigmatización de las ingenierías como difíciles)
+	~	
+	~		|
+
+Fortalecimiento en formación en ciencias y matematicas en colegios  = A FUNCTION OF(\
+		 Inversión del MinTIC)
+	~	
+	~		|
+
+Graduados de carreras TI contratados  = A FUNCTION OF( Graduados de carreras TI)
+	~	
+	~		|
+
+Inversión del MinTIC  = A FUNCTION OF( Déficit profesionales TI locales)
+	~	
+	~		|
+
+Reconversión de ingenieros de otras áreas a programas TI  = A FUNCTION OF( Inversión del MinTIC\
+		)
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$192-192-192,0,Times New Roman|12||0-0-0|0-0-0|0-0-255|-1--1--1|-1--1--1|96,96,100,0
+10,1,Estudiantes carreras TI,497,261,36,19,8,131,0,0,0,0,0,0
+10,2,Graduados de carreras TI,582,351,46,19,8,131,0,0,0,0,0,0
+10,3,Inversión del MinTIC,367,414,46,21,8,131,0,0,0,0,0,0
+10,4,Fortalecimiento en formación en ciencias y matematicas en colegios,186,345,92,28,8,3,0,0,0,0,0,0
+10,5,Capacidades desarrolladas en matemáticas y ciencias en los bachilleres,123,195,95,28,8,3,0,0,0,0,0,0
+10,6,Estigmatización de las ingenierías como difíciles,435,79,78,19,8,3,0,0,0,0,0,0
+10,7,Deserción estudiantil,490,15,33,19,8,3,0,0,0,0,0,0
+10,8,Capacidad instalada de las universidades,591,146,77,23,8,131,0,0,0,0,0,0
+10,9,Déficit profesionales TI locales,456,479,65,19,8,3,0,0,0,0,0,0
+10,10,Demanda de profesionales TI locales,357,558,75,19,8,3,0,0,0,0,0,0
+10,11,Reconversión de ingenieros de otras áreas a programas TI,475,680,103,34,8,131,0,0,0,0,0,0
+10,12,Graduados de carreras TI contratados,564,430,73,19,8,131,0,0,0,0,0,0
+1,13,1,2,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(559,297)|
+1,14,3,4,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(280,406)|
+1,15,4,5,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(130,279)|
+1,16,5,6,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(247,97)|
+1,17,6,25,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(406,136)|
+1,18,9,3,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(428,470)|
+1,19,10,9,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(364,519)|
+1,20,11,1,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(705,475)|
+1,21,3,11,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(343,663)|
+1,22,5,7,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(222,67)|
+1,23,8,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(529,190)|
+1,24,1,8,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(565,234)|
+10,25,Estudiantes aplicando a ingenierías,324,202,69,19,8,131,0,0,0,0,0,0
+1,26,5,25,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(250,158)|
+1,27,25,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(383,179)|
+1,28,2,12,1,0,43,0,2,65,0,-1--1--1,|12||0-0-0,1|(595,385)|
+1,29,12,9,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(519,474)|
+1,30,7,1,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(657,187)|
+1,31,3,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(388,302)|
+10,32,Profesionales TI extranjeros contratados,538,614,75,19,8,3,0,0,0,0,0,0
+1,33,9,32,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(565,534)|
+1,34,32,10,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(379,617)|
+12,35,0,472,546,32,32,4,135,0,0,-1,0,0,0
+B1
+12,36,0,624,522,31,31,5,135,0,0,-1,0,0,0
+B2
+12,37,0,475,366,30,30,4,135,0,0,-1,0,0,0
+B3
+12,38,0,214,243,29,29,4,135,0,0,-1,0,0,0
+B4
+12,39,0,321,141,27,27,4,135,0,0,-1,0,0,0
+B5
+12,40,0,551,205,20,20,5,7,0,0,-1,0,0,0
+B7
+12,41,0,554,67,27,27,4,135,0,0,-1,0,0,0
+B6
+10,42,Becas otorgadas,284,283,53,11,8,3,0,0,0,0,0,0
+1,43,3,42,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(312,366)|
+1,44,42,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(455,242)|
+12,45,0,368,278,20,20,4,7,0,0,-1,0,0,0
+B8
+///---\\\
+:L<%^E!@
+9:Current
+23:0
+15:0,0,0,0,0,0
+19:100,0
+27:0,
+34:0,
+5:Reconversión de ingenieros de otras áreas a programas TI
+24:0
+25:0
+26:0

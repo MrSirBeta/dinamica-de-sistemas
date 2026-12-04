@@ -1,0 +1,133 @@
+{UTF-8}
+Corrupción  = A FUNCTION OF( Eficiencia,Impunidad,Opinion medios comunicación,Paradigmas materialistas\
+		,Transparencia de información)
+	~	
+	~		|
+
+Asignación de recursos  = A FUNCTION OF( Corrupción,Eficiencia)
+	~	
+	~		|
+
+Avance social e infrestructura  = A FUNCTION OF( Asignación de recursos)
+	~	
+	~		|
+
+Confianza pública  = A FUNCTION OF( Legitimidad)
+	~	
+	~		|
+
+Opinion medios comunicación  = A FUNCTION OF( Corrupción)
+	~	
+	~		|
+
+Eficiencia  = A FUNCTION OF( Avance social e infrestructura)
+	~	
+	~		|
+
+Impunidad  = A FUNCTION OF( Confianza pública,Corrupción)
+	~	
+	~		|
+
+Legitimidad  = A FUNCTION OF( Transparencia de información)
+	~	
+	~		|
+
+Paradigmas materialistas  = A FUNCTION OF( )
+	~	
+	~		|
+
+Transparencia de información  = A FUNCTION OF( Corrupción,Legitimidad)
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$192-192-192,0,Times New Roman|12||0-0-0|0-0-0|0-0-255|-1--1--1|-1--1--1|96,96,100,0
+10,1,Corrupción,594,261,57,28,8,131,0,0,0,0,0,0
+10,3,Paradigmas materialistas,950,266,39,19,8,3,0,0,0,0,0,0
+10,4,Impunidad,797,339,34,11,8,3,0,0,0,0,0,0
+10,5,Opinion medios comunicación,494,494,50,19,8,3,0,0,0,0,0,0
+10,6,Transparencia de información,694,63,55,19,8,3,0,0,0,0,0,0
+10,7,Asignación de recursos,411,141,45,19,8,3,0,0,0,0,0,0
+10,8,Legitimidad,865,86,37,11,8,3,0,0,0,0,0,0
+10,9,Confianza pública,1005,71,56,15,8,131,0,0,0,0,0,0
+1,10,3,1,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(770,222)|
+1,11,1,7,1,0,45,0,2,192,0,-1--1--1,|12||0-0-0,1|(525,187)|
+10,12,Avance social e infrestructura,222,116,50,19,8,3,0,0,0,0,0,0
+1,13,7,12,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(331,97)|
+10,14,Eficiencia,282,262,31,11,8,3,0,0,0,0,0,0
+1,15,12,14,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(198,216)|
+1,16,14,1,1,0,45,0,2,192,0,-1--1--1,|12||0-0-0,1|(414,305)|
+1,17,14,7,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(387,225)|
+1,19,1,5,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(557,439)|
+1,20,5,1,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(503,363)|
+1,21,1,4,1,0,45,0,2,192,0,-1--1--1,|12||0-0-0,1|(706,257)|
+1,22,4,1,1,0,43,0,2,64,0,-1--1--1,|12||0-0-0,1|(709,330)|
+1,23,1,6,1,0,45,0,2,192,0,-1--1--1,|12||0-0-0,1|(592,138)|
+1,24,6,8,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(831,39)|
+1,25,8,9,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(953,148)|
+1,26,8,6,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(777,122)|
+1,27,6,1,1,0,45,0,2,64,0,-1--1--1,|12||0-0-0,1|(676,180)|
+1,28,9,4,1,0,43,0,2,192,0,-1--1--1,|12||0-0-0,1|(1065,280)|
+12,29,0,291,179,20,20,4,7,0,0,-1,0,0,0
+R1
+12,30,0,465,242,20,20,5,7,0,0,-1,0,0,0
+B1
+12,31,0,542,377,20,20,5,7,0,0,-1,0,0,0
+B2
+12,32,0,695,289,20,20,5,7,0,0,-1,0,0,0
+B3
+12,33,0,779,75,20,20,4,7,0,0,-1,0,0,0
+R2
+12,34,0,632,160,20,20,5,7,0,0,-1,0,0,0
+B4
+12,35,0,945,201,20,20,5,7,0,0,-1,0,0,0
+B5
+///---\\\
+:L<%^E!@
+9:Current
+23:0
+15:0,0,0,0,0,0
+19:100,0
+27:0,
+34:0,
+5:Asignación de recursos
+35:Date
+36:YYYY-MM-DD
+37:2000
+38:1
+39:1
+40:2
+41:0
+42:1
+24:0
+25:0
+26:0
